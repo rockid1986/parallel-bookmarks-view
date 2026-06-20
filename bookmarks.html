@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Parallel Bookmarks View</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="appbar">
+      <div class="brand" aria-label="Parallel Bookmarks View">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div class="brand-copy">
+          <h1>Parallel Bookmarks</h1>
+          <p id="summary">Loading...</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="mode-switch" role="group" aria-label="Display mode">
+          <button class="mode-button is-active" type="button" data-mode="flow" aria-pressed="true">Flow columns</button>
+          <button class="mode-button" type="button" data-mode="folders" aria-pressed="false">By folder</button>
+        </div>
+
+        <label class="search-box" aria-label="Search bookmarks">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"></path>
+          </svg>
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Search title, URL, or folder">
+        </label>
+
+        <div class="theme-switch" role="group" aria-label="Theme">
+          <button class="theme-button is-active" type="button" data-theme="default" aria-pressed="true" title="Original" aria-label="Original">
+            <span class="theme-swatch theme-swatch-default" aria-hidden="true"></span>
+          </button>
+          <button class="theme-button" type="button" data-theme="cool" aria-pressed="false" title="Cool" aria-label="Cool">
+            <span class="theme-swatch theme-swatch-cool" aria-hidden="true"></span>
+          </button>
+          <button class="theme-button" type="button" data-theme="cute" aria-pressed="false" title="Cute" aria-label="Cute">
+            <span class="theme-swatch theme-swatch-cute" aria-hidden="true"></span>
+          </button>
+          <button class="theme-button" type="button" data-theme="fresh" aria-pressed="false" title="Fresh" aria-label="Fresh">
+            <span class="theme-swatch theme-swatch-fresh" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <button class="icon-button" id="openTabButton" type="button" title="Open in tab" aria-label="Open in tab">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 3h6v6"></path>
+            <path d="M10 14 21 3"></path>
+            <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
+          </svg>
+        </button>
+
+        <button class="icon-button" id="refreshButton" type="button" title="Refresh site icons" aria-label="Refresh site icons">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 1-15.53 6.21"></path>
+            <path d="M3 12A9 9 0 0 1 18.53 5.79"></path>
+            <path d="M3 19v-6h6"></path>
+            <path d="M21 5v6h-6"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="flowView" class="flow-view" aria-live="polite"></section>
+      <section id="folderView" class="folder-view is-hidden" aria-live="polite"></section>
+
+      <div id="emptyState" class="empty-state is-hidden">
+        <h2>No matching bookmarks</h2>
+        <p>Try another keyword.</p>
+      </div>
+    </main>
+
+    <script src="bookmarks.js"></script>
+  </body>
+</html>

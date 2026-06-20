@@ -1,0 +1,222 @@
+{
+  "extensionName": {
+    "message": "并列书签视图"
+  },
+  "extensionShortName": {
+    "message": "并列书签"
+  },
+  "extensionDescription": {
+    "message": "将书签栏项目按多列展示，方便快速查看和搜索。"
+  },
+  "loading": {
+    "message": "读取中..."
+  },
+  "loadFailed": {
+    "message": "读取失败"
+  },
+  "displayMode": {
+    "message": "显示方式"
+  },
+  "flowMode": {
+    "message": "连续分栏"
+  },
+  "folderMode": {
+    "message": "按文件夹"
+  },
+  "searchBookmarks": {
+    "message": "搜索书签"
+  },
+  "searchPlaceholder": {
+    "message": "搜索标题、网址或文件夹"
+  },
+  "themeSelector": {
+    "message": "主题"
+  },
+  "themeDefault": {
+    "message": "原风格"
+  },
+  "themeCool": {
+    "message": "酷炫"
+  },
+  "themeCute": {
+    "message": "可爱"
+  },
+  "themeFresh": {
+    "message": "清新"
+  },
+  "openInTab": {
+    "message": "在标签页打开"
+  },
+  "refresh": {
+    "message": "刷新"
+  },
+  "refreshIcons": {
+    "message": "刷新网站图标"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "emptyTitle": {
+    "message": "没有匹配的书签"
+  },
+  "emptyHint": {
+    "message": "换个关键词试试。"
+  },
+  "unnamedBookmark": {
+    "message": "未命名书签"
+  },
+  "bookmarkHeading": {
+    "message": "书签"
+  },
+  "rootFolder": {
+    "message": "根目录"
+  },
+  "bookmarkCount": {
+    "message": "$count$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "matchedBookmarkCount": {
+    "message": "$matched$ / $total$ 项",
+    "placeholders": {
+      "matched": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "folderSubtitle": {
+    "message": "$folder$ · $count$ 个",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "folderItemCount": {
+    "message": "$count$ 项",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "backToParent": {
+    "message": "返回上级"
+  },
+  "openBookmark": {
+    "message": "打开"
+  },
+  "editBookmark": {
+    "message": "修改"
+  },
+  "copyUrl": {
+    "message": "复制网址"
+  },
+  "refreshBookmarkIcon": {
+    "message": "重新获取图标"
+  },
+  "deleteBookmark": {
+    "message": "删除"
+  },
+  "editTitle": {
+    "message": "修改书签"
+  },
+  "bookmarkTitle": {
+    "message": "名称"
+  },
+  "bookmarkUrl": {
+    "message": "网址"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirmDeleteBookmark": {
+    "message": "删除“$title$”？",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationFailed": {
+    "message": "操作失败"
+  },
+  "demoStressBookmark": {
+    "message": "压力测试书签 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoBookmarksBar": {
+    "message": "书签栏"
+  },
+  "demoBookmark": {
+    "message": "示例书签 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoTools": {
+    "message": "工具"
+  },
+  "demoTool": {
+    "message": "示例工具 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoDevResources": {
+    "message": "开发资料"
+  },
+  "demoResource": {
+    "message": "示例资料 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoFavorites": {
+    "message": "常用"
+  },
+  "demoFavorite": {
+    "message": "示例常用 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoLongList": {
+    "message": "预览长列表"
+  },
+  "demoOtherBookmarks": {
+    "message": "其他书签"
+  },
+  "demoOther": {
+    "message": "示例其他 $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  }
+}

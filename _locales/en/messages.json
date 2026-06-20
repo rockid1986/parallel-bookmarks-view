@@ -1,0 +1,222 @@
+{
+  "extensionName": {
+    "message": "Parallel Bookmarks View"
+  },
+  "extensionShortName": {
+    "message": "Parallel Bookmarks"
+  },
+  "extensionDescription": {
+    "message": "Display bookmark bar items in adaptive columns for faster browsing and search."
+  },
+  "loading": {
+    "message": "Loading..."
+  },
+  "loadFailed": {
+    "message": "Failed to load"
+  },
+  "displayMode": {
+    "message": "Display mode"
+  },
+  "flowMode": {
+    "message": "Flow columns"
+  },
+  "folderMode": {
+    "message": "By folder"
+  },
+  "searchBookmarks": {
+    "message": "Search bookmarks"
+  },
+  "searchPlaceholder": {
+    "message": "Search title, URL, or folder"
+  },
+  "themeSelector": {
+    "message": "Theme"
+  },
+  "themeDefault": {
+    "message": "Original"
+  },
+  "themeCool": {
+    "message": "Cool"
+  },
+  "themeCute": {
+    "message": "Cute"
+  },
+  "themeFresh": {
+    "message": "Fresh"
+  },
+  "openInTab": {
+    "message": "Open in tab"
+  },
+  "refresh": {
+    "message": "Refresh"
+  },
+  "refreshIcons": {
+    "message": "Refresh site icons"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "emptyTitle": {
+    "message": "No matching bookmarks"
+  },
+  "emptyHint": {
+    "message": "Try another keyword."
+  },
+  "unnamedBookmark": {
+    "message": "Untitled bookmark"
+  },
+  "bookmarkHeading": {
+    "message": "Bookmarks"
+  },
+  "rootFolder": {
+    "message": "Root"
+  },
+  "bookmarkCount": {
+    "message": "$count$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "matchedBookmarkCount": {
+    "message": "$matched$ / $total$ items",
+    "placeholders": {
+      "matched": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "folderSubtitle": {
+    "message": "$folder$ · $count$ items",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "folderItemCount": {
+    "message": "$count$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "backToParent": {
+    "message": "Back"
+  },
+  "openBookmark": {
+    "message": "Open"
+  },
+  "editBookmark": {
+    "message": "Edit"
+  },
+  "copyUrl": {
+    "message": "Copy URL"
+  },
+  "refreshBookmarkIcon": {
+    "message": "Refresh icon"
+  },
+  "deleteBookmark": {
+    "message": "Delete"
+  },
+  "editTitle": {
+    "message": "Edit bookmark"
+  },
+  "bookmarkTitle": {
+    "message": "Name"
+  },
+  "bookmarkUrl": {
+    "message": "URL"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "confirmDeleteBookmark": {
+    "message": "Delete \"$title$\"?",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationFailed": {
+    "message": "Operation failed"
+  },
+  "demoStressBookmark": {
+    "message": "Stress test bookmark $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoBookmarksBar": {
+    "message": "Bookmarks bar"
+  },
+  "demoBookmark": {
+    "message": "Example bookmark $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoTools": {
+    "message": "Tools"
+  },
+  "demoTool": {
+    "message": "Example tool $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoDevResources": {
+    "message": "Developer resources"
+  },
+  "demoResource": {
+    "message": "Example resource $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoFavorites": {
+    "message": "Favorites"
+  },
+  "demoFavorite": {
+    "message": "Example favorite $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "demoLongList": {
+    "message": "Long preview list"
+  },
+  "demoOtherBookmarks": {
+    "message": "Other bookmarks"
+  },
+  "demoOther": {
+    "message": "Example other $number$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  }
+}
